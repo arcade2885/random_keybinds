@@ -3,9 +3,9 @@
 	"id": "keybind-coup",
 	"version": "${version}",
 	"name": "Keybind Coup",
-	"description": "This is an example description! Tell everyone what your mod is about!",
+	"description": "Social chaos mod: players vote on global keybind changes that scramble everyone's controls for the duration of a round.",
 	"authors": [
-		"Me!"
+		"arcade2885"
 	],
 	"contact": {
 		"homepage": "https://fabricmc.net/",
